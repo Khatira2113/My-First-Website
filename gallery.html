@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang=”en”>
+<head>
+  <meta charset=”UTF-8” />
+  <meta name=”viewport” content=”width=device-width, initial-scale=1.0”/>
+  <title>My Gallery</title>
+  <style>
+    Body {
+      Font-family: ‘Segoe UI’, sans-serif;
+      Background-color: #fefefe;
+      Margin: 0;
+      Padding: 0;
+    }
+
+    .container {
+      Max-width: 1000px;
+      Margin: 40px auto;
+      Padding: 20px;
+      Text-align: center;
+    }
+
+    H1 {
+      Font-size: 2.5em;
+      Color: #333;
+      Margin-bottom: 10px;
+    }
+
+    P {
+      Font-size: 1.2em;
+      Color: #555;
+      Margin-bottom: 40px;
+    }
+
+    .gallery {
+      Display: grid;
+      Grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      Gap: 20px;
+    }
+
+    .gallery img {
+      Width: 100%;
+      Height: 250px;
+      Object-fit: cover;
+      Border-radius: 12px;
+      Box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+      Transition: transform 0.3s ease;
+    }
+
+    .gallery img:hover {
+      Transform: scale(1.05);
+    }
+  </style>
+</head>
+<body>
+
+  <div class=”container”>
+    <h1>Welcome to My Gallery</h1>
+    <p>Here I’ve shared a few of my favorite pictures that I personally love and enjoy.</p>
+	<img src="InShot_20250422_114159822.jpg" alt="photo 1" style="width: 600px; height: auto;">
+	<img src="InShot_20250410_022134227.jpg" alt="photo 2" style="width: 600px; height: auto;">
+	<img src="InShot_20250409_220437942.jpg" alt="photo 3" style="width: 600px; height: auto;">
+	<img src="InShot_20250404_5432956.jpg" alt="photo 4" style="width: 600px; height: auto;">
+</body>
+</html>
+

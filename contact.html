@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang=”en”>
+<head>
+  <meta charset=”UTF-8”>
+  <title>Simple Contact Form</title>
+  <style>
+    Body {
+      Font-family: Arial, sans-serif;
+      Background-color: #f2f2f2;
+      Display: flex;
+      Flex-direction: column;
+      Align-items: center;
+      Justify-content: center;
+      Height: 100vh;
+      Margin: 0;
+    }
+    .container {
+      Background-color: white;
+      Padding: 30px 40px;
+      Border-radius: 15px;
+      Box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+      Width: 360px;
+    }
+    H2 {
+      Margin-bottom: 20px;
+      Text-align: center;
+      Color: #333;
+    }
+    p.intro {
+      text-align: center;
+      margin-bottom: 20px;
+      color: #444;
+      font-size: 16px;
+    }
+    Label {
+      Display: block;
+      Margin: 10px 0 5px;
+      Font-weight: bold;
+    }
+    Input[type=”text”],
+    Input[type=”email”],
+    Textarea {
+      Width: 100%;
+      Padding: 8px;
+      Border: 1px solid #ccc;
+      Border-radius: 8px;
+      Box-sizing: border-box;
+      Font-size: 14px;
+    }
+    Textarea {
+      Resize: vertical;
+      Height: 100px;
+    }
+    Button {
+      Width: 100%;
+      Background-color: #28a745;
+      Color: white;
+      Border: none;
+      Padding: 10px;
+      Font-size: 16px;
+      Border-radius: 8px;
+      Margin-top: 15px;
+      Cursor: pointer;
+    }
+    Button:hover {
+      Background-color: #218838;
+    }
+    .email-note {
+      Text-align: center;
+      Margin-top: 20px;
+      Font-size: 14px;
+      Color: #666;
+    }
+  </style>
+</head>
+<body>
+  <div class=”container”>
+    <p class=”intro”>Feel free to reach out to me by filling this form below:</p>
+    <h2>Contact Us</h2>
+    <form>
+      <label for=”name”>Your Name</label>
+      <input type=”text” id=”name” name=”name” required>
+
+      <label for=”email”>Email Address</label>
+      <input type=”email” id=”email” name=”email” required>
+
+      <label for=”message”>Your Message</label>
+      <textarea id=”message” name=”message” required></textarea>
+
+      <button type=”submit”>Send Message</button>
+    </form>
+    <p class=”email-note”>You can also contact me directly at: <strong>khatiramoradi2113@gmail.com</strong></p>
+  </div>
+</body>
+</html>
